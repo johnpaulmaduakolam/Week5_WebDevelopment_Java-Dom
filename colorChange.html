@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Change</title>
+
+    <style>
+        .wrap{
+            width: 50%;
+            margin: 2rem auto;
+            padding: 2rem 0;
+            background-color: #fff;
+            box-shadow: 0 4px 2px 1px black;
+        }
+
+        #my_header{
+            text-align: center;
+        }
+
+        button{
+            background-color: green;
+            color: white;
+            font-size: 1rem;
+            display: block;
+            margin: auto;
+            padding: 0.9rem  1rem;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <h1 id="my_header">You are Welcome to Our Website</h1>
+        <button onClick="changeColor()">Click Me...</button>
+    </div>
+
+
+    <script>
+
+        let myHead = document.getElementById("my_header");
+
+        function changeColor() {
+            myHead.textContent = "Great job! you are welcome to our website";
+            myHead.style.color = "blue";
+
+            let newDiv = document.createElement("div");
+            newDiv.textContent = "This is a new content created using JavaScript.";
+            newDiv.style.marginTop = "1rem";
+            newDiv.style.textAlign = "center";
+            newDiv.style.fontSize = "1.2rem";
+            newDiv.style.fontWeight = "bold";
+            document.body.appendChild(newDiv);
+        }
+    </script>
+
+</body>
+
+</html>

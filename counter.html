@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+
+    <style>
+        .wrap {
+            width: 60%;
+            margin: 0 auto;
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 1rem;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 2rem
+        }
+
+        .increase,
+        .minus,
+        .reset {
+            padding: 0.5rem 1rem;
+            font-size: 1rem;
+            font-weight: bold;
+            margin: 0.5rem;
+            cursor: pointer;
+        }
+
+        .increase {
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .minus {
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .reset {
+            background-color: white;
+            color: #222;
+            border: 2px solid blue;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrap">
+        <h1 id="header">0</h1>
+        <button onClick="increase()" class="increase">Add</button>
+        <button onClick="minus()" class="minus">Minus</button>
+        <button onClick="reset()" class="reset">Reset</button>
+
+
+    </div>
+
+
+
+    <script>
+        // Element Selection
+        let head = document.querySelector("#header");
+        let count = 0;
+
+        function increase() {
+            count++;
+            head.textContent = count;
+        }
+
+
+        
+        function minus() {
+            count--;
+            head.textContent = count;
+        }
+
+
+
+        function reset() {
+            count = 0;
+            head.textContent = count;
+        }
+
+
+
+
+
+    </script>
+
+
+
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
